@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorldGBC Taxonomy Database</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>WorldGBC Taxonomy Database</h1>
+      <p class="subtitle">Sustainable Finance Taxonomies Around the World</p>
+    </div>
+  </header>
+
+  <nav id="main-nav">
+    <button class="nav-btn active" data-view="dashboard">Dashboard</button>
+    <button class="nav-btn" data-view="countries">Countries</button>
+    <button class="nav-btn" data-view="taxonomies">Taxonomies</button>
+    <button class="nav-btn" data-view="compare">Compare</button>
+  </nav>
+
+  <main id="app">
+    <!-- Dashboard View -->
+    <section id="view-dashboard" class="view active">
+      <div class="stats-grid" id="stats-grid"></div>
+      <div class="dashboard-row">
+        <div class="card">
+          <h2>Taxonomy Status by Region</h2>
+          <div id="region-chart"></div>
+        </div>
+        <div class="card">
+          <h2>Status Overview</h2>
+          <div id="status-chart"></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>All Countries</h2>
+        <div id="country-map-grid"></div>
+      </div>
+    </section>
+
+    <!-- Countries View -->
+    <section id="view-countries" class="view">
+      <div class="card">
+        <div class="filter-bar">
+          <input type="text" id="country-search" placeholder="Search countries..." class="search-input">
+          <select id="region-filter" class="filter-select">
+            <option value="">All Regions</option>
+          </select>
+          <select id="status-filter" class="filter-select">
+            <option value="">All Statuses</option>
+          </select>
+        </div>
+        <table class="data-table" id="countries-table">
+          <thead>
+            <tr>
+              <th data-sort="name">Country / Region</th>
+              <th data-sort="region">Region</th>
+              <th data-sort="status">Taxonomy Status</th>
+              <th>WG Participant</th>
+              <th>GBC in WG</th>
+              <th>Analysis</th>
+            </tr>
+          </thead>
+          <tbody id="countries-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Taxonomies View -->
+    <section id="view-taxonomies" class="view">
+      <div class="taxonomy-grid" id="taxonomy-grid"></div>
+      <div id="taxonomy-detail" class="card" style="display:none;"></div>
+    </section>
+
+    <!-- Compare View -->
+    <section id="view-compare" class="view">
+      <div class="card">
+        <h2>Compare Taxonomies</h2>
+        <p class="compare-hint">Select two or more taxonomies to compare side by side.</p>
+        <div class="compare-selector" id="compare-selector"></div>
+        <div id="compare-result"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data source: WorldGBC Taxonomy Database V3 &mdash; Built for the World Green Building Council</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
