@@ -18,6 +18,7 @@
     <button class="nav-btn active" data-view="dashboard">Dashboard</button>
     <button class="nav-btn" data-view="countries">Countries</button>
     <button class="nav-btn" data-view="taxonomies">Taxonomies</button>
+    <button class="nav-btn" data-view="rating-tools">Rating Tools</button>
     <button class="nav-btn" data-view="compare">Compare</button>
   </nav>
 
@@ -75,6 +76,46 @@
       <div id="taxonomy-detail" class="card" style="display:none;"></div>
     </section>
 
+    <!-- Rating Tools View -->
+    <section id="view-rating-tools" class="view">
+      <div class="card">
+        <h2>Green Building Rating Tools &mdash; ASEAN Taxonomy Alignment</h2>
+        <p class="rt-subtitle">Assessment of 32 rating tools from 16 certification schemes across Asia Pacific, mapped against the ASEAN Taxonomy V3 (Dec 2024). Source: WorldGBC APN &amp; OCBC, September 2025.</p>
+        <div class="filter-bar">
+          <select id="rt-activity-filter" class="filter-select">
+            <option value="construction">Construction of New Buildings</option>
+            <option value="acquisition">Acquisition / Ownership of Buildings</option>
+            <option value="renovation">Renovation of Existing Buildings</option>
+          </select>
+          <select id="rt-country-filter" class="filter-select">
+            <option value="">All Countries</option>
+          </select>
+          <select id="rt-alignment-filter" class="filter-select">
+            <option value="">All Alignment Levels</option>
+            <option value="strong">Strong Alignment</option>
+            <option value="moderate">Moderate Alignment</option>
+            <option value="limited">Limited Alignment</option>
+          </select>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Alignment Heat Map</h3>
+        <div class="heatmap-legend" id="heatmap-legend"></div>
+        <div class="heatmap-wrap">
+          <table class="heatmap-table" id="heatmap-table"></table>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Overall Alignment by Environmental Objective</h3>
+        <div id="obj-alignment-chart"></div>
+      </div>
+      <div class="card">
+        <h3>Key Gaps Identified</h3>
+        <ul id="key-gaps-list"></ul>
+      </div>
+      <div id="rt-detail" class="card" style="display:none;"></div>
+    </section>
+
     <!-- Compare View -->
     <section id="view-compare" class="view">
       <div class="card">
@@ -87,7 +128,7 @@
   </main>
 
   <footer>
-    <p>Data source: WorldGBC Taxonomy Database V3 &mdash; Built for the World Green Building Council</p>
+    <p>Data source: WorldGBC Taxonomy Database V3 &amp; WorldGBC APN Alignment Analysis (Sep 2025) &mdash; Built for the World Green Building Council</p>
   </footer>
 
   <script src="app.js"></script>

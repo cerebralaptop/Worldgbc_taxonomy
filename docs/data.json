@@ -1200,30 +1200,182 @@
     {
       "id": "ASEAN",
       "name": "ASEAN",
-      "taxonomy_name": "",
-      "publication_date": "",
-      "languages": "",
-      "geographical_coverage": "",
-      "documents_link": "",
+      "has_data": true,
+      "taxonomy_name": "ASEAN Taxonomy for Sustainable Finance",
+      "publication_date": "Version 3, December 2024. First published March 2021.",
+      "languages": "English",
+      "geographical_coverage": "ASEAN Member States (Brunei, Cambodia, Indonesia, Laos, Malaysia, Myanmar, Philippines, Singapore, Thailand, Vietnam)",
+      "documents_link": "ASEAN Taxonomy for Sustainable Finance V3",
       "documents_ref": "",
       "ref_name": "",
       "ref_publication": "",
-      "alignment_levels": "",
-      "layers": "",
-      "layers_ref": "",
-      "activity_reference": "",
+      "alignment_levels": "Yes",
+      "layers": "Green (Tier 1) and Amber (Tier 2) — traffic-light system (Green/Amber/Red)",
+      "layers_ref": "Green = substantial contribution to EOs. Amber = transitional activities. Red = significant harm or not aligned.",
+      "activity_reference": "Activities defined per sector. Built environment references NACE and national classification systems. Dual-tiered: Foundation Framework (qualitative) + Plus Standard (science-based TSC).",
       "other_approach": "",
-      "env_objectives_policy": "",
-      "social_criteria": "",
-      "social_criteria_how": "",
-      "has_data": false,
-      "activities": [],
-      "env_objectives": [],
-      "activity_objective_matrix": [],
-      "green_criteria": [],
-      "transition_criteria": [],
-      "dnsh_criteria": [],
-      "social_safeguards": []
+      "env_objectives_policy": "Paris Agreement, ASEAN sustainability goals, SDGs. Designed for interoperability with EU Taxonomy.",
+      "social_criteria": "Yes",
+      "social_criteria_how": "Minimum social safeguards: promotion and protection of human rights (ASEAN Human Rights Declaration), prevention of forced labour and protection of children's rights, impact on communities near investments.",
+      "activities": [
+        {
+          "label": "Activity 1",
+          "name": "Construction of new buildings",
+          "ref": ""
+        },
+        {
+          "label": "Activity 2",
+          "name": "Renovation of existing buildings",
+          "ref": ""
+        },
+        {
+          "label": "Activity 3",
+          "name": "Acquisition and ownership of buildings",
+          "ref": ""
+        },
+        {
+          "label": "Activity 4",
+          "name": "Demolition and site preparation",
+          "ref": ""
+        },
+        {
+          "label": "Activity 5",
+          "name": "Electric vehicle charging stations",
+          "ref": ""
+        },
+        {
+          "label": "Activity 6",
+          "name": "Energy performance, measurement, regulation and control",
+          "ref": ""
+        },
+        {
+          "label": "Activity 7",
+          "name": "Renewable technologies",
+          "ref": ""
+        },
+        {
+          "label": "Activity 8",
+          "name": "Early warning systems",
+          "ref": ""
+        }
+      ],
+      "env_objectives": [
+        {
+          "label": "Env. objective 1",
+          "name": "Climate Change Mitigation",
+          "ref": "EO1: Avoid/reduce GHG emissions or enable others to do so"
+        },
+        {
+          "label": "Env. objective 2",
+          "name": "Climate Change Adaptation",
+          "ref": "EO2: Increase resilience to current/future physical climate risks"
+        },
+        {
+          "label": "Env. objective 3",
+          "name": "Protection of Healthy Ecosystems and Biodiversity",
+          "ref": "EO3: Conserve, restore or avoid harm to ecosystems and biodiversity"
+        },
+        {
+          "label": "Env. objective 4",
+          "name": "Resource Resilience and Transition to a Circular Economy",
+          "ref": "EO4: Improve efficiency in use of materials, water and resources"
+        }
+      ],
+      "activity_objective_matrix": [
+        {
+          "activity": "Construction of new buildings",
+          "objectives": {
+            "Climate Change Mitigation": true,
+            "Climate Change Adaptation": true,
+            "Circular Economy": true
+          }
+        },
+        {
+          "activity": "Renovation of existing buildings",
+          "objectives": {
+            "Climate Change Mitigation": true,
+            "Climate Change Adaptation": true,
+            "Circular Economy": true
+          }
+        },
+        {
+          "activity": "Acquisition and ownership of buildings",
+          "objectives": {
+            "Climate Change Mitigation": true,
+            "Climate Change Adaptation": true
+          }
+        }
+      ],
+      "green_criteria": [
+        {
+          "activity": "Construction of new buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Tier 1 (Green): Certified under a national/international GBC programme at an advanced level including climate change mitigation criteria.\n\nTier 2 (Amber): Certified by a relevant Green Building rating tool AND an Energy Efficiency Improvement Plan is prepared to reduce current EUI.",
+            "Climate Change Adaptation": "Tier 1 (Green): Adaptation solutions implemented that substantially reduce material physical climate risks, evidenced by CRVA or advanced certification in climate adaptation. Climate projections based on IPCC guidance. Solutions must not adversely affect others, favour nature-based approaches, align with adaptation plans, and be monitored.",
+            "Circular Economy": "Tier 1 (Green): Maintain 75% existing structure and envelope, reuse 30% interior non-structural elements, and achieve minimum 10% reduction in GWP plus two other life cycle impact categories via LCA.\n\nTier 2 (Amber): Maintain 45% structure, reuse 15% interior materials, achieve 5% LCA reduction."
+          }
+        },
+        {
+          "activity": "Renovation of existing buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Tier 1 (Green): Advanced GBC certification AND reduction of EUI of at least 30%.\n\nTier 2 (Amber): GBC certification AND reduction of EUI of at least 15%.",
+            "Climate Change Adaptation": "Same adaptation criteria as construction of new buildings.",
+            "Circular Economy": "Same circular economy criteria as construction (structure retention, interior reuse, LCA thresholds)."
+          }
+        },
+        {
+          "activity": "Acquisition and ownership of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Tier 1 (Green): Advanced GBC certification. For commercial assets with ACMV >290kW: energy performance monitoring and assessment required.\n\nTier 2 (Amber): GBC certification AND Energy Efficiency Improvement Plan to reduce EUI.",
+            "Climate Change Adaptation": "Same adaptation criteria as construction of new buildings."
+          }
+        }
+      ],
+      "transition_criteria": [
+        {
+          "activity": "Construction of new buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Tier 2 (Amber): Building certified by relevant Green Building rating tool AND an Energy Efficiency Improvement Plan is in place to reduce EUI."
+          }
+        }
+      ],
+      "dnsh_criteria": [
+        {
+          "activity": "Construction of new buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Plans for management and minimisation of Scope 1, 2 and relevant Scope 3 emissions.",
+            "Climate Change Adaptation": "Conduct a Climate Risk and Vulnerability Assessment (CRVA) per ASEAN Taxonomy Annex 3.",
+            "Water resources": "Identify and manage water quality/consumption risks. Water Quality Protection and Conservation Management Plans developed and implemented. Monitor compliance.",
+            "Biodiversity": "Environmental Impact Assessment. Impact assessments on water, noise, air, soil, biodiversity. Management plans for each. Lifecycle Assessment (LCA) on products, materials and processes using ISO 14040/14044."
+          }
+        },
+        {
+          "activity": "Renovation of existing buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Same DNSH as construction.",
+            "Climate Change Adaptation": "Same DNSH as construction.",
+            "Water resources": "Same DNSH as construction.",
+            "Biodiversity": "Same DNSH as construction."
+          }
+        },
+        {
+          "activity": "Acquisition and ownership of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Same DNSH as construction.",
+            "Climate Change Adaptation": "Same DNSH as construction.",
+            "Water resources": "Same DNSH as construction.",
+            "Biodiversity": "Same DNSH as construction."
+          }
+        }
+      ],
+      "social_safeguards": [
+        {
+          "activity": "All activities",
+          "by_objective": {
+            "Climate Change Mitigation": "Promotion and protection of human rights per ASEAN Human Rights Declaration and Phnom Penh Statement. Prevention of forced labour and protection of children's rights per ASEAN agreements on migrant workers' rights. Mitigate negative impacts on nearby communities, especially vulnerable groups."
+          }
+        }
+      ]
     },
     {
       "id": "CBI",
