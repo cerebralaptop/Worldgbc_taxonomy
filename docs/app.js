@@ -1,5 +1,6 @@
 let DATA = null;
 let RT = null; // Rating tools data
+let FG = null; // Finance guide data
 
 function statusClass(status) {
   if (status.includes('Published')) return 'published';
@@ -28,13 +29,16 @@ document.querySelectorAll('.nav-btn').forEach(btn => {
 Promise.all([
   fetch('data.json').then(r => r.json()),
   fetch('rating_tools.json').then(r => r.json()),
-]).then(([data, rt]) => {
+  fetch('finance_guide.json').then(r => r.json()),
+]).then(([data, rt, fg]) => {
   DATA = data;
   RT = rt;
+  FG = fg;
   renderDashboard();
   renderCountries();
   renderTaxonomies();
   renderRatingTools();
+  renderFinance();
   renderCompare();
 });
 
@@ -547,4 +551,95 @@ function renderCompareResult() {
   }
 
   result.innerHTML = html || '<p style="color:var(--text-light);">Select at least 2 items of the same type, or mix taxonomies and tools for cross-reference.</p>';
+}
+
+// ─── Sustainable Finance ───
+function renderFinance() {
+  if (!FG) return;
+  renderTaxonomyLandscape();
+  renderFinanceAlignment();
+  renderImpactIndicators();
+  renderCaseStudies();
+  document.getElementById('fin-activity-filter').addEventListener('change', renderFinanceAlignment);
+}
+
+function renderTaxonomyLandscape() {
+  const tools = ['BREEAM', 'Green Mark', 'Green Star', 'LEED', 'HQE'];
+  const envObjs = ['climate_mitigation', 'climate_adaptation', 'water', 'circular_economy', 'pollution', 'biodiversity'];
+  const envLabels = ['Climate Mitigation', 'Climate Adaptation', 'Water', 'Circular Economy', 'Pollution', 'Biodiversity'];
+
+  let html = '<thead><tr><th>Taxonomy</th><th>Year</th><th>System</th>';
+  html += '<th>New</th><th>Acq.</th><th>Reno.</th>';
+  envLabels.forEach(l => { html += `<th class="rotated">${l}</th>`; });
+  tools.forEach(t => { html += `<th class="rotated">${t}</th>`; });
+  html += '<th>Notes</th></tr></thead><tbody>';
+
+  FG.taxonomies_comparison.forEach(t => {
+    html += `<tr><td>${t.name}</td><td>${t.year}</td><td>${t.system}</td>`;
+    html += `<td>${t.activities.new_construction ? '<span class="tax-check">&#10003;</span>' : '<span class="tax-cross">—</span>'}</td>`;
+    html += `<td>${t.activities.acquisition ? '<span class="tax-check">&#10003;</span>' : '<span class="tax-cross">—</span>'}</td>`;
+    html += `<td>${t.activities.renovation ? '<span class="tax-check">&#10003;</span>' : '<span class="tax-cross">—</span>'}</td>`;
+    envObjs.forEach(eo => {
+      html += `<td>${t.env_objectives[eo] ? '<span class="tax-check">&#10003;</span>' : '<span class="tax-cross">—</span>'}</td>`;
+    });
+    tools.forEach(tool => {
+      html += `<td>${t.tools[tool] ? '<span class="tax-check">&#10003;</span>' : '<span class="tax-cross">—</span>'}</td>`;
+    });
+    html += `<td style="font-size:0.7rem;max-width:150px;">${t.notes}</td></tr>`;
+  });
+
+  html += '</tbody>';
+  document.getElementById('taxonomy-landscape-table').innerHTML = html;
+}
+
+function renderFinanceAlignment() {
+  const activity = document.getElementById('fin-activity-filter').value;
+  const data = FG[activity];
+  if (!data) return;
+
+  const fwCriteria = FG.framework_criteria;
+  const gbpCols = fwCriteria['Green Bond/Loan Principles'];
+  const euCols = fwCriteria['EU Taxonomy'];
+  const cbiCols = fwCriteria['Climate Bonds Standard'];
+
+  const scoreMap = { aligned: 4, conditional: 2, not_aligned: 1 };
+
+  let html = '<thead><tr><th>Rating Tool</th>';
+  html += `<th colspan="${gbpCols.length}" style="background:#e3f2fd;text-align:center;">Green Bond/Loan Principles</th>`;
+  html += `<th colspan="${euCols.length}" style="background:#e8f5e9;text-align:center;">EU Taxonomy</th>`;
+  html += `<th colspan="${cbiCols.length}" style="background:#fff3e0;text-align:center;">Climate Bonds</th>`;
+  html += '</tr><tr><th></th>';
+  gbpCols.forEach(c => { html += `<th class="rotated" style="background:#e3f2fd;">${c}</th>`; });
+  euCols.forEach(c => { html += `<th class="rotated" style="background:#e8f5e9;">${c}</th>`; });
+  cbiCols.forEach(c => { html += `<th class="rotated" style="background:#fff3e0;">${c}</th>`; });
+  html += '</tr></thead><tbody>';
+
+  data.forEach(t => {
+    html += `<tr><td>${t.tool}</td>`;
+    t.gbp.forEach(v => { html += `<td><span class="hm-cell hm-${scoreMap[v]}" title="${v}"></span></td>`; });
+    t.eu.forEach(v => { html += `<td><span class="hm-cell hm-${scoreMap[v]}" title="${v}"></span></td>`; });
+    t.cbi.forEach(v => { html += `<td><span class="hm-cell hm-${scoreMap[v]}" title="${v}"></span></td>`; });
+    html += '</tr>';
+  });
+
+  html += '</tbody>';
+  document.getElementById('finance-alignment-table').innerHTML = html;
+}
+
+function renderImpactIndicators() {
+  document.getElementById('impact-indicators').innerHTML = FG.impact_indicators.map(cat =>
+    `<div class="indicator-category"><h4>${cat.category}</h4><ul>${cat.measures.map(m => `<li>${m}</li>`).join('')}</ul></div>`
+  ).join('');
+}
+
+function renderCaseStudies() {
+  document.getElementById('case-studies-grid').innerHTML = '<div class="case-study-grid">' + FG.case_studies.map(cs =>
+    `<div class="case-study-card">
+      <h4>${cs.entity}</h4>
+      <div class="cs-meta">${cs.location} &mdash; ${cs.type}</div>
+      <div class="cs-cert">${cs.certification}</div>
+      <div class="cs-meta">${cs.framework}</div>
+      <div class="cs-highlights">${cs.highlights}</div>
+    </div>`
+  ).join('') + '</div>';
 }

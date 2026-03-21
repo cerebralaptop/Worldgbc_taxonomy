@@ -19,6 +19,7 @@
     <button class="nav-btn" data-view="countries">Countries</button>
     <button class="nav-btn" data-view="taxonomies">Taxonomies</button>
     <button class="nav-btn" data-view="rating-tools">Rating Tools</button>
+    <button class="nav-btn" data-view="finance">Sustainable Finance</button>
     <button class="nav-btn" data-view="compare">Compare</button>
   </nav>
 
@@ -114,6 +115,47 @@
         <ul id="key-gaps-list"></ul>
       </div>
       <div id="rt-detail" class="card" style="display:none;"></div>
+    </section>
+
+    <!-- Sustainable Finance View -->
+    <section id="view-finance" class="view">
+      <div class="card">
+        <h2>Sustainable Finance &mdash; Rating Tools &amp; Frameworks</h2>
+        <p class="rt-subtitle">How green building rating tools align with Green Bond/Loan Principles, EU Taxonomy, and Climate Bonds Standard. Source: Financing Transformation Guide (A-HQE, BRE, GBCA, SGBC, USGBC, June 2024).</p>
+      </div>
+      <div class="card">
+        <h3>Global Taxonomy Landscape</h3>
+        <p style="color:var(--text-light);font-size:0.85rem;margin-bottom:0.75rem;">14 released taxonomies covering real estate activities, showing which rating tools each recognises.</p>
+        <div class="heatmap-wrap">
+          <table class="heatmap-table" id="taxonomy-landscape-table"></table>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Rating Tool Alignment with Finance Frameworks</h3>
+        <div class="filter-bar">
+          <select id="fin-activity-filter" class="filter-select">
+            <option value="new_buildings">New Buildings &amp; Major Refurbishments</option>
+            <option value="building_operations">Building Operations</option>
+            <option value="building_upgrades">Building Upgrades</option>
+          </select>
+        </div>
+        <div class="heatmap-wrap">
+          <table class="heatmap-table" id="finance-alignment-table"></table>
+        </div>
+        <div class="fin-legend" style="display:flex;gap:1.2rem;margin-top:0.75rem;font-size:0.8rem;">
+          <span><span class="hm-cell hm-4" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></span> Aligned</span>
+          <span><span class="hm-cell hm-2" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></span> Conditional</span>
+          <span><span class="hm-cell hm-1" style="width:14px;height:14px;display:inline-block;vertical-align:middle;margin-right:4px;"></span> Not aligned / N/A</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Impact Indicators for Green Bonds &amp; Loans</h3>
+        <div id="impact-indicators"></div>
+      </div>
+      <div class="card">
+        <h3>Case Studies</h3>
+        <div id="case-studies-grid"></div>
+      </div>
     </section>
 
     <!-- Compare View -->
