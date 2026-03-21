@@ -1,0 +1,1858 @@
+{
+  "cover_countries": [
+    {
+      "name": "South Africa",
+      "region": "AFRICA",
+      "status": "Published / In force",
+      "wg_participant": "Georgina Smit",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Kenya",
+      "region": "AFRICA",
+      "status": "Under development",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "Mauritius",
+      "region": "AFRICA",
+      "status": "Under development",
+      "wg_participant": "Tony Lee Luen Len",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Nigeria",
+      "region": "AFRICA",
+      "status": "",
+      "wg_participant": "ADEKUNLE ADEKUNLE",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Namibia",
+      "region": "AFRICA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Zimbabwe",
+      "region": "AFRICA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Botswana",
+      "region": "AFRICA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Cameroon",
+      "region": "AFRICA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Tanzania",
+      "region": "AFRICA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Uganda",
+      "region": "AFRICA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Iraq",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "Husam Sameer",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Saudi Arabia",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Qatar",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Palestine",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Egypt",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "Moataz El-dakroury",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Kuwait",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Jordan",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Emirates  (UAE)",
+      "region": "MENA",
+      "status": "Under development",
+      "wg_participant": "Abdullatif Albitawi",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Morocco",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Tunisia",
+      "region": "MENA",
+      "status": "Under development",
+      "wg_participant": "Afifa Ben Ezzine; Imen Kouki; Besma Mellah",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Lebanon",
+      "region": "MENA",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Central American",
+      "region": "AMERICAS",
+      "status": "Under development",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "USA",
+      "region": "AMERICAS",
+      "status": "",
+      "wg_participant": "Aidee Olmos",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Colombia",
+      "region": "AMERICAS",
+      "status": "Published / In force",
+      "wg_participant": "Jairo Audor",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Brasil",
+      "region": "AMERICAS",
+      "status": "Under development",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Mexico",
+      "region": "AMERICAS",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "Chile",
+      "region": "AMERICAS",
+      "status": "Published / In force",
+      "wg_participant": "María Fernanda Aguirre Bustos; Gabriela Sabadini",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Ecuador",
+      "region": "AMERICAS",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Peru",
+      "region": "AMERICAS",
+      "status": "Under development",
+      "wg_participant": "Rodolfo Santa María; Lucas Luis\nSarmiento Lui",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Canada",
+      "region": "AMERICAS",
+      "status": "Cancelled",
+      "wg_participant": "Daniel Beaudin-Hall",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Panama",
+      "region": "AMERICAS",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "Venezuela",
+      "region": "AMERICAS",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Guatemala",
+      "region": "AMERICAS",
+      "status": "Under development",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "Paraguay",
+      "region": "AMERICAS",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Argentina",
+      "region": "AMERICAS",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Uruguay",
+      "region": "AMERICAS",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "El Salvador",
+      "region": "AMERICAS",
+      "status": "Under development",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "Costa Rica",
+      "region": "AMERICAS",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "EU",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Julie Emmrich",
+      "gbc_in_wg": "",
+      "gbc_in_network": "",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Sweden",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Norway",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Irish",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Italy",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Finland",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Spain",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "France",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Hanane El Hayek",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Netherlands",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Thomas Heye",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Austrian",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Switzerland",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Poland",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Dorota Bartosz",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Iceland",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Czech Republic",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Germany",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Archie Parakh",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Slovenia",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Iztok Kamenski",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Luxembourg",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Serbia",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Vladimir Nedeljković",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Bulgaria",
+      "region": "EUROPE",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Ukraine",
+      "region": "EUROPE",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Croatia",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Marko Markić",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Greece",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Hungary",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "Gabor Szarvas",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "Turkey",
+      "region": "EUROPE",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "UK",
+      "region": "EUROPE",
+      "status": "Cancelled",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Denmark",
+      "region": "EUROPE",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "EU Taxonomy",
+      "scope2": ""
+    },
+    {
+      "name": "ASEAN",
+      "region": "ASIA PACIFIC",
+      "status": "Published / In force",
+      "wg_participant": "Helen Bell",
+      "gbc_in_wg": "",
+      "gbc_in_network": "",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Japan",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Singapore",
+      "region": "ASIA PACIFIC",
+      "status": "Published / In force",
+      "wg_participant": "Benjamin Towell",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "India",
+      "region": "ASIA PACIFIC",
+      "status": "Under development",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "Hong Kong",
+      "region": "ASIA PACIFIC",
+      "status": "Published / In force",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": "Yes"
+    },
+    {
+      "name": "Australia",
+      "region": "ASIA PACIFIC",
+      "status": "Published / In force",
+      "wg_participant": "Jorge Chapa",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "Yes",
+      "scope1": "Yes",
+      "scope2": ""
+    },
+    {
+      "name": "Malaysia",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Taiwan",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Kazakhstan",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "South Korea",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Cambodia",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Sri Lanka",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Pakistan",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Philippine",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Indonesia",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Vietnam",
+      "region": "ASIA PACIFIC",
+      "status": "",
+      "wg_participant": "",
+      "gbc_in_wg": "",
+      "gbc_in_network": "Yes",
+      "scope1": "",
+      "scope2": ""
+    },
+    {
+      "name": "Climate Bonds Initiative",
+      "region": "International",
+      "status": "Published / In force",
+      "wg_participant": "Aishwarya Sankar",
+      "gbc_in_wg": "Yes",
+      "gbc_in_network": "",
+      "scope1": "Yes",
+      "scope2": ""
+    }
+  ],
+  "taxonomies": [
+    {
+      "id": "EU",
+      "name": "EU",
+      "taxonomy_name": "EU taxonomy for sustainable activities",
+      "publication_date": "The Taxonomy Regulation entered into force on 12 July 2020 -  technical screening criteria for each environmental objective comes through delegated and implementing acts.",
+      "languages": "All EU languages",
+      "geographical_coverage": "EU members states - non-EU countries such as Switzerland or Norway also implement the EU taxonomy in their own jurisdictions",
+      "documents_link": "Delegated Regulation (EU) 2021/2139 of 4 June 2021 (Climate Delegated Act), Delegated Regulation (EU) 2023/2486 of 27 June 2023 (Environmental Delegated Act)",
+      "documents_ref": "https://finance.ec.europa.eu/regulation-and-supervision/financial-services-legislation/implementing-and-delegated-acts/taxonomy-regulation_en",
+      "ref_name": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R0852",
+      "ref_publication": "https://finance.ec.europa.eu/sustainable-finance/tools-and-standards/eu-taxonomy-sustainable-activities_en",
+      "alignment_levels": "No",
+      "layers": "Only green",
+      "layers_ref": "Pass / fail of technical screening criteria",
+      "activity_reference": "The EU Taxonomy NACE alternate classification mapping represents an indicative mapping of selected industry classification systems, and how they relate to the description of economic activities in the EU Taxonomy Delegated Acts adopted by the Commission.",
+      "other_approach": "NA",
+      "env_objectives_policy": "EU Green Deal",
+      "social_criteria": "Yes",
+      "social_criteria_how": "After complying with the technical screening criteria a company must also meet minimum safeguards (e.g.  human rights violations)",
+      "has_data": true,
+      "activities": [
+        {
+          "label": "Activity 1",
+          "name": "Construction of new buildings",
+          "ref": "https://ec.europa.eu/sustainable-finance-taxonomy/activities/activity/350/view"
+        },
+        {
+          "label": "Activity 2",
+          "name": "Acquisition and ownership of buildings",
+          "ref": "https://ec.europa.eu/sustainable-finance-taxonomy/activities/activity/356/view"
+        },
+        {
+          "label": "Activity 3",
+          "name": "Renovation of existing buildings",
+          "ref": "https://ec.europa.eu/sustainable-finance-taxonomy/activities/activity/351/view"
+        },
+        {
+          "label": "Activity 4",
+          "name": "Demolition and wrecking of buildings and other structures",
+          "ref": "https://ec.europa.eu/sustainable-finance-taxonomy/activities/activity/396/view"
+        },
+        {
+          "label": "Activity 5",
+          "name": "Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)",
+          "ref": ""
+        },
+        {
+          "label": "Activity 6",
+          "name": "Installation, maintenance and repair of energy efficiency equipment",
+          "ref": ""
+        },
+        {
+          "label": "Activity 7",
+          "name": "Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings",
+          "ref": ""
+        },
+        {
+          "label": "Activity 8",
+          "name": "Installation, maintenance and repair of renewable energy technologies",
+          "ref": ""
+        },
+        {
+          "label": "Activity 9",
+          "name": "Maintenance of roads and motorways",
+          "ref": ""
+        },
+        {
+          "label": "Activity 10",
+          "name": "Use of concrete in civil engineering",
+          "ref": ""
+        }
+      ],
+      "env_objectives": [
+        {
+          "label": "Env. objective 1",
+          "name": "Climate Change Mitigation",
+          "ref": "https://ec.europa.eu/sustainable-finance-taxonomy/"
+        },
+        {
+          "label": "Env. objective 2",
+          "name": "Climate Change Adaptation",
+          "ref": ""
+        },
+        {
+          "label": "Env. objective 3",
+          "name": "Water resources",
+          "ref": "Sustainable Use and Protection of Water and Marine Resources"
+        },
+        {
+          "label": "Env. objective 4",
+          "name": "Circular Economy",
+          "ref": "Transition to a Circular Economy"
+        },
+        {
+          "label": "Env. objective 5",
+          "name": "Pollution Prevention and Control",
+          "ref": ""
+        },
+        {
+          "label": "Env. objective 6",
+          "name": "Biodiversity",
+          "ref": "Protection and Restoration of Biodiversity and Ecosystems"
+        }
+      ],
+      "activity_objective_matrix": [],
+      "green_criteria": [
+        {
+          "activity": "Construction of new buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "The Primary Energy Demand (PED) is at least 10 % lower than the threshold set for the nearly zero-energy building (NZEB) requirements in the Energy Performance of Buildings Directive AND there is an Energy Performance Certificate (EPC).\n\nFor buildings larger than 5000 m2:\n> upon completion, air-tightness and thermal integrity test is completed, and any deviation in the levels of performance set at the design stage or defects in the building envelope are disclosed to investors and clients. Where robust and traceable quality control processes are in place during the construction process this is acceptable as an alternative.\n>the life-cycle Global Warming Potential (GWP) of the building resulting from the construction has been calculated for each stage in the life cycle and is disclosed to investors and clients on demand.",
+            "Climate Change Adaptation": "1. Physical and non-physical solutions (‘adaptation solutions’) that substantially reduce the most material physical climate risks implemented.\n\n2. Material physical climate risks dentified (see list in Appendix A) by performing a robust climate risk and vulnerability assessment: 2.a. screening of physical climate risks that may affect the performance of the economic activity during its expected lifetime; 2.b. climate risk and vulnerability assessment to assess the materiality of the identified physical climate risks; 2.c. assessment of adaptation solutions to reduce the identified physical climate risks.\n\n3. Climate projections and impact assessments are based on best practice and available guidance, and take into account the state-of-the-art science for vulnerability and risk analysis (e.g. IPCC or scientific peer-reviewed publications and open source or paying models)\n\n4. The adaptation solutions implemented: 4.a. do not adversely affect the adaptation efforts or the level of resilience to physical climate risks of other people, of nature, of cultural heritage, of assets and of other economic activities; 4.b. favour nature-based solutions or rely on blue or green infrastructure, 4.c. are consistent with local, sectoral, regional or national adaptation plans and strategies; 4.d. are monitored and measured against pre-defined indicators and remedial action is considered where those indicators are not met; 4..e. solutions comply with the do no significant harm technical screening criteria for that activity.",
+            "Circular Economy": "1. 90% (by mass) of non-hazardous waste is reused or recycled\n\n2. Calculation of the life cycle Global Warming Potential\n\n3. Circular design including design for adaptability and deconstruction\n\n4. Three heaviest materials have a maximum primary raw material content of:\no 85% for concrete and stone\no 85% for brick, tile and ceramic\no 90% for bio-based materials\no 85% for glass/mineral insulation\no 75% for non bio-based plastic\no 65% for metals\no 83% for gypsum\n\n5. Electronic tools used for Environmental Product Declarations"
+          }
+        },
+        {
+          "activity": "Acquisition and ownership of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "For buildings built before 31 December 2020:\n> at least an Energy Performance Certificate (EPC) class A, OR the building is within the top 15% of the national or regional building stock expressed as operational Primary Energy Demand (PED) and demonstrated by adequate evidenc by at least distinguishing between residential and non-residential buildings.\n\nFor buildings built after 31 December 2020:\n> Same criteria as for the construction of new buildings\n\nFor large non-residential building with an effective rated output of over 290 kW for heating/cooling/ventilation:\n> efficiently operated through energy performance monitoring and assessment.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Renovation of existing buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "The building renovation complies with the applicable requirements for major renovations.\n\nAlternatively, it leads to a reduction of primary energy demand (PED) of at least 30%.",
+            "Climate Change Adaptation": "Same as for construction",
+            "Circular Economy": "1. 70% of non-hazardous waste is reused or recycled\n\n2. Calculation of the life cycle Global Warming Potential\n\n3. Circular design including design for adaptability and deconstruction\n\n4. Minimum 50% of the original building is retained\n\n5. Three heaviest materials have a maximum primary raw material content of:\no 70% for concrete and stone\no 70% for brick, tile and ceramic\no 80% for bio-based materials\no 70% for glass/mineral insulation\no 50% for non bio-based plastic\no 30% for metals\no 65% for gypsum\n\n6. Electronic tools used for Environmental Product Declarations"
+          }
+        },
+        {
+          "activity": "Demolition and wrecking of buildings and other structures",
+          "by_objective": {
+            "Circular Economy": "1. Before the activity takes place one of the Level 1 design concept of the Level(s) indicator 2.2 checklist is discussed and agreed:\n- definition of key performance indicators and target ambition level;\n- identification of project-specific constraints that may compromise the target ambition level (such as time, labour and space) and how to minimise these constraints;\n- details of the pre-demolition auditing procedure;\n- an outline waste management plan that prioritises selective deconstruction, decontamination and source separation of waste streams. Where these actions are not prioritised, an explanation is provided to justify why selective deconstruction, decontamination or source separation of waste streams are not technologically feasible in the project - cost or financial considerations not a viable reason. \n\n2 &3. Pre-demolition audit and waste treatment in line with the EU Construction and Demolition Waste Management Protocol.\n\n4. 90% of non-hazardous waste is reused or recycled OR  95% of the mineral fraction and 70% of the non-mineral fraction of the non-hazardous demolition waste is separately collected and prepared for reuse or recycled."
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)",
+          "by_objective": {
+            "Climate Change Mitigation": "Installation, maintenance or repair of charging stations for electric vehicles.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of energy efficiency equipment",
+          "by_objective": {
+            "Climate Change Mitigation": "The activity consists of one from the list below AND complies with minimum requirements for individual components and systems as defined in Directive 2010/31/EU AND, where applicable, are rated in the highest two populated classes of energy efficiency:\n- insulation to existing envelope components, such as external walls (including green walls), roofs (including green roofs), lofts, basements and ground floors (including measures to ensure air-tightness, measures to reduce the effects of thermal bridges and scaffolding) and products for the application of the insulation to the building envelope (including mechanical fixings and adhesive);\n- replacement of existing windows with new energy efficient windows;\n- replacement of existing external doors with new energy efficient doors;\n- installation and replacement of energy efficient light sources;\n- installation, replacement, maintenance and repair of heating, ventilation and air-conditioning (HVAC) and water heating systems, including equipment related to district heating services, with highly efficient technologies;\n- installation of low water and energy using kitchen and sanitary water fittings which comply with technical specifications set out in Appendix E and, in case of shower solutions, mixer showers, shower outlets and taps, have a max water flow of 6 L/min or less.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Installation, maintenance and repair of:\n- zoned thermostats, smart thermostat systems and sensing equipment, including motion and day light control;\n- building automation and control systems, building energy management systems (BEMS), lighting control systems and energy management systems (EMS);\n- smart meters for gas, heat, cool and electricity;\n- façade and roofing elements with a solar shading or solar control function, including those that support the growing of vegetation.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of renewable energy technologies",
+          "by_objective": {
+            "Climate Change Mitigation": "Installed on-site as technical building systems, installation, maintenance and repair of: \n- solar photovoltaic systems and the ancillary technical equipment;\n- solar hot water panels and the ancillary technical equipment;\n- heat pumps contributing to the targets for renewable energy in heat and cool in accordance with Directive (EU) 2018/2001 and the ancillary technical equipment (includes upgrades);\n- wind turbines and the ancillary technical equipment;\n- solar transpired collectors and the ancillary technical equipment;\n- thermal or electric energy storage units and the ancillary technical equipment;\n- high efficiency micro CHP (combined heat and power) plant;\n- heat exchanger/recovery systems.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Maintenance of roads and motorways",
+          "by_objective": {
+            "Circular Economy": "1. Where main road elements (binder course, surface course or concrete slabs) are demolished or removed, the preparing for re-use or recycling of the non-hazardous waste generated onsite is 100% (by mass in kilogrammes), excluding backfilling. This excludes naturally occurring material referred to in category 17 05 04 in the European List of Waste established by Commission Decision 2000/532/EC.\n\n2. Where the road elements (binder course, surface course and concrete slabs) are newly installed after demolition or removal, including any roads which are built on a temporary basis for the purpose of carrying out the maintenance works, at least 50% (by mass in kilogrammes) of the structural road elements used are re-used or recycled materials or non-hazardous industrial by-products.\n\n3. The re-used or recycled materials are not moved over distances greater than 2.5 times the distance between the construction site and the nearest production facility for equivalent primary raw materials, to avoid that the use of re-used or recycled materials leads to higher CO2 emissions than the use of primary raw materials.\n\n4. Where newly installed, the binder course has a service lifetime no shorter than 20 years.\n\n5. The use of primary raw material for road furniture is minimised through the use of secondary raw materials(129). The operator of the activity ensures that for metals, such as steel restraint systems, a maximum of 30% of the material come from primary raw material. The threshold is calculated by subtracting the secondary raw material from the total amount of each material category used in the works measured by mass in kilogrammes. Where the information on the recycled content of the construction product is not available, it is to be counted as comprising 100% primary raw material. In order to respect the Waste Hierarchy and thereby favour re-use over recycling, re-used construction products, including those containing non-waste materials reprocessed on site, are to be counted as comprising zero primary raw material."
+          }
+        },
+        {
+          "activity": "Use of concrete in civil engineering",
+          "by_objective": {
+            "Circular Economy": "1. Construction and demolition waste is treated in line with the EU Construction and Demolition Waste Management Protocol, in particular by setting sorting systems. 90% (by mass) of non-hazardous waste is reused or recycled, excluding backfilling, excluding naturally occurring material, by reporting on the Level(s) indicator 2.2 using the Level 2 reporting format for different waste streams.\n\n2. Construction designs and techniques support circularity via the incorporation of concepts for design for adaptability and deconstruction as outlined in Level(s) indicators 2.3 and 2.4 respectively, complying Level(s) indicators 2.3 and 2.4 at Level 2.\n\n3. The use of primary raw material is minimised through the use of secondary raw materials - maximum of 70% come from primary raw material. This criterion applies to in-situ poured concrete, pre-cast products, and all constituent materials, including any reinforcement. The threshold is calculated by subtracting the secondary raw material from the total amount of material used measured by mass in kilogrammes. Where the information on the recycled content of the construction product is not available, it is to be counted as comprising 100% primary raw material. In order to respect the Waste Hierarchy and thereby favour re-use over recycling, re-used construction products, including those containing non-waste materials reprocessed on site, are to be counted as comprising zero primary raw material.  \n\n4. The secondary raw materials are not moved over distances greater than 2.5 times the distance between the construction site and the nearest production facility for equivalent primary raw materials, to avoid that the use of re-used or recycled materials leads to higher CO2 emissions than the use of primary raw materials."
+          }
+        }
+      ],
+      "transition_criteria": [
+        {
+          "activity": "Construction of new buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Not applicable in the EU Taxonomy"
+          }
+        }
+      ],
+      "dnsh_criteria": [
+        {
+          "activity": "Construction of new buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "1. The building is not dedicated to extraction, storage, transport or manufacture of fossil fuels.\n\n2. The Primary Energy Demand (PED) does not exceed nearly zero-energy building (NZEB) requirements and is certified with an Energy Performance Certificate (EPC).",
+            "Climate Change Adaptation": "The activity complies with the criteria set out in Appendix A: generic criteria for dnsh to climate change adaptation.\n1. An activity must identify which climate risks apply, assess their materiality, and determine adaptation solutions.\n\n2. The assessment must reflect the activity’s lifetime and scale, using up-to-date science and appropriate projections.\n\n3. For existing assets: roll out an adaptation plan within up to 5 years; for new assets: integrate adaptation upfront before operations start.\n\n4. Solutions must be compatible with broader adaptation strategies, consider nature-based approaches, and ensure they don’t shift risk onto other environmental objectives (comply with DNSH).\n\n5. At a minimum, the listed hazards (temperature, wind, water, solid mass) must be considered.",
+            "Water resources": "Where installed, except for installations in residential building units, the specified water use for the following water appliances are attested by product datasheets, a building certification or an existing product label in the Union, in accordance with the technical specifications laid down in Appendix E to this Annex:\n\nwash hand basin taps and kitchen taps have a maximum water flow of 6 litres/min;\nshowers have a maximum water flow of 8 litres/min;\nWCs, including suites, bowls and flushing cisterns, have a full flush volume of a maximum of 6 litres and a maximum average flush volume of 3,5 litres;\nurinals use a maximum of 2 litres/bowl/hour. Flushing urinals have a maximum full flush volume of 1 litre.\nTo avoid impact from the construction site, the activity complies with the criteria set out in Appendix B to this Annex.",
+            "Circular Economy": "1. 70% (by weight) of the non-hazardous construction and demolition waste (CDW) (excluding naturally occurring material) generated on the construction site is prepared for reuse, recycling and other material recovery.\n\n2. Operators limit waste generation in processes related to CDW and take into account best available techniques and use selective demolition to enable removal and safe handling of hazardous substances and facilitate reuse and high-quality recycling by selective removal of materials, using available sorting systems for CDW.\n\n3. Building designs and construction techniques support circularity and in particular demonstrate how they are designed to be more resource efficient, adaptable, flexible and dismantlable to enable reuse and recycling.",
+            "Pollution Prevention and Control": "Building components and materials used in the construction comply with the criteria set out in Appendix C to this Annex.\n\nBuilding components and materials used in the construction that may come into contact with occupiers(351) emit less than 0,06 mg of formaldehyde per m3 of test chamber air upon testing in accordance with the conditions specified in Annex XVII to Regulation (EC) No 1907/2006 and less than 0,001 mg of other categories 1A and 1B carcinogenic volatile organic compounds per m3 of test chamber air, upon testing in accordance with CEN/EN 16516(352) or ISO 16000-3:2011(353) or other equivalent standardised test conditions and determination methods(354).\n\nWhere the new construction is located on a potentially contaminated site (brownfield site), the site has been subject to an investigation for potential contaminants, for example using standard ISO 18400(355).\n\nMeasures are taken to reduce noise, dust and pollutant emissions during construction or maintenance works.",
+            "Biodiversity": "1. Environmental Impact Assessment (EIA) or screening completed,\n\n2. Site has undergone an appropriate assessment if located in or near biodiversity-sensitive areas,\n\n3. Building is not built on one of the following:\n(a) arable land and crop land with a moderate to high level of soil fertility and below ground biodiversity (EU LUCAS database)\n(b) greenfield land of recognised high biodiversity value and land that serves as habitat of endangered species (European Red List / IUCN Red List)\n(c) land matching the definition of forest as set out in national law (National GHG inventory (priority resource), FAO definition of forest (secondary source)"
+          }
+        },
+        {
+          "activity": "Acquisition and ownership of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "> The building is not dedicated to extraction, storage, transport or manufacture of fossil fuels.\n\n> For buildings built before 31 December 2020, the building has at least an Energy Performance Certificate (EPC) class C OR  the building is within the top 30% of the national or regional building stock expressed as operational Primary Energy Demand (PED), at least distinguishes between residential and non-residential buildings.\n\n> For buildings built after 31 December 2020, the PED does not exceed nearly zero-energy building (NZEB) requirements AND is certified using an as built Energy Performance Certificate (EPC).",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Renovation of existing buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "The building is not dedicated to extraction, storage, transport or manufacture of fossil fuels.",
+            "Climate Change Adaptation": "Same as for construction",
+            "Water resources": "The specified water use for the following water appliances is attested by product datasheets, a building certification or an existing product label in the Union, in accordance with the technical specifications laid down in Appendix E, EXCEPT for residential building units:\n- wash hand basin taps and kitchen taps have a maximum water flow of 6 litres/min;\n- showers have a maximum water flow of 8 litres/min;\n- WCs, including suites, bowls and flushing cisterns, have a full flush volume of a maximum of 6 litres and a maximum average flush volume of 3,5 litres;\n- urinals use a maximum of 2 litres/bowl/hour. Flushing urinals have a maximum full flush volume of 1 litre.",
+            "Circular Economy": "1. 70% of non-hazardous waste is reused or recycled\n\n2.  Limit waste generation in processes related construction and demolition, in line with the EU Construction and Demolition Waste Management Protocol and taking into account best available techniques and using selective demolition to enable removal and safe handling of hazardous substances and facilitate reuse and high-quality recycling by selective removal of materials, using available sorting systems for construction and demolition waste.\n\n3. Circular design including design for adaptability and deconstruction",
+            "Pollution Prevention and Control": "Building components and materials used in the construction comply with the criteria set out in Appendix C to this Annex.\n\nBuilding components and materials used in the building renovation that may come into contact with occupiers(369) emit less than 0,06 mg of formaldehyde per m3 of test chamber air upon testing in accordance with the conditions specified in Annex XVII to Regulation (EC) No 1907/2006 and less than 0,001 mg of other categories 1A and 1B carcinogenic volatile organic compounds per m3 of test chamber air, upon testing in accordance with CEN/EN 16516 or ISO 16000-3:2011(370) or other equivalent standardised test conditions and determination methods(371).\n\nMeasures are taken to reduce noise, dust and pollutant emissions during construction or maintenance works."
+          }
+        },
+        {
+          "activity": "Demolition and wrecking of buildings and other structures",
+          "by_objective": {
+            "Climate Change Mitigation": "The building owner or contractor must ensure that, during renovation, refurbishment, or demolition, foam panels or laminated boards containing fluorinated greenhouse gases, hydrofluorocarbons, or ozone-depleting substances (as defined in Regulations (EU) 517/2014 and 1005/2009) are handled to prevent emissions and enable reuse or destruction of the foams or gases. Gas recovery must be performed by trained personnel.\n\nIf recovery is technically infeasible, the operator must document and justify this, retain the record for five years, and provide it upon request.",
+            "Climate Change Adaptation": "Same as for construction",
+            "Water resources": "The activity complies with the criteria set out in Appendix B to this Annex.",
+            "Pollution Prevention and Control": "Measures are taken to reduce noise, dust and pollutant emissions during demolition and wrecking works.",
+            "Biodiversity": "The activity complies with the criteria set out in Appendix D to this Annex."
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)",
+          "by_objective": {
+            "Climate Change Mitigation": "The building is not dedicated to extraction, storage, transport or manufacture of fossil fuels.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of energy efficiency equipment",
+          "by_objective": {
+            "Climate Change Mitigation": "The building is not dedicated to extraction, storage, transport or manufacture of fossil fuels.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "The building is not dedicated to extraction, storage, transport or manufacture of fossil fuels.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of renewable energy technologies",
+          "by_objective": {
+            "Climate Change Mitigation": "The building is not dedicated to extraction, storage, transport or manufacture of fossil fuels.",
+            "Climate Change Adaptation": "Same as for construction"
+          }
+        },
+        {
+          "activity": "Maintenance of roads and motorways",
+          "by_objective": {
+            "Climate Change Mitigation": "A traffic congestion mitigation plan to be implemented during the maintenance works is presented.",
+            "Climate Change Adaptation": "Same as for construction",
+            "Water resources": "The activity complies with the criteria set out in Appendix B to this Annex.",
+            "Pollution Prevention and Control": "Measures are taken to reduce noise, vibrations, dust and pollutant emissions during construction or maintenance works. \n\nWhen choosing road surface types, low noise road surfaces are preferred, in accordance with the comprehensive criterion B7 ‘minimum requirements for low-noise pavement design’ of the EU Green Public Procurement Criteria for Road Design, Construction and Maintenance, and considering low-noise road surfaces a priority for all roads under the scope of Directive 2002/49/EC.",
+            "Biodiversity": "The activity complies with the criteria set out in Appendix D to this Annex."
+          }
+        },
+        {
+          "activity": "Use of concrete in civil engineering",
+          "by_objective": {
+            "Climate Change Mitigation": "1. The built asset is not dedicated to the extraction, storage, transport or manufacture of fossil fuels.\n\n2. For the cement used in this activity, the greenhouse gas emissions(140) from the production processes are:\n- for grey cement clinker, lower than 0,816(141) tCO2e per tonne of grey cement clinker;\n- for cement from grey clinker or alternative hydraulic binder, lower than 0,530(142) tCO2e per tonne of cement or alternative binder manufactured.",
+            "Climate Change Adaptation": "Same as for construction",
+            "Water resources": "The activity complies with the criteria set out in Appendix B to this Annex.",
+            "Pollution Prevention and Control": "Construction materials comply with Appendix C.\n\nMaterials in contact with occupants emit ≤0.06 mg/m³ formaldehyde and ≤0.001 mg/m³ of other category 1A/1B carcinogenic VOCs, tested per relevant standards (Annex XVII, CEN/EN 16516, ISO 16000-3).\n\nBrownfield sites are investigated for contaminants (e.g., per ISO 18400).\n\nMeasures are taken to minimize noise, vibration, dust, and pollutant emissions during construction and maintenance.\n\nNoise and vibrations are mitigated in sensitive areas through acoustic planning (trenches, barriers, etc.) in line with Directive 2002/49/EC.",
+            "Biodiversity": "Avoid harm to species and habitats wherever the activity occurs by:\n1. Activity complies with Appendix D\n\n> in the EU:\n- no significant effects on Natura 2000 sites in view of their conservation objectives on the basis of an appropriate assessment \n- the activity is not detrimental to the recovery or maintenance of the populations of species protected at a favourable conservation status. \n- the activity is also not detrimental to the recovery or maintenance of the habitat types concerned and protected at a favourable conservation status; \n\n> outside of the EU:\n- activities are conducted in accordance with applicable law related to the conservation of habitats and species."
+          }
+        }
+      ],
+      "social_safeguards": [
+        {
+          "activity": "Construction of new buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "> For all entities:\nAlignment with the OECD Guidelines for Multinational Enterprises and the UN Guiding Principles on Business and Human Rights, including the principles and rights set out in the eight fundamental conventions identified in the Declaration of the International Labour Organisation on Fundamental Principles and Rights at Work and the International Bill of Human Rights.\n\n> For entities / funds on capital markets:\nUndertakings shall adhere to the principle of ‘do no significant harm’ referred to in point (17) of Article 2 of Regulation (EU) 2019/2088, which refers to disclosures of how adverse impacts have been taken into account. These are a set of climate, environment-related and social and employee, respect for human rights, anti-corruption and anti-bribery matters indicators, which are called Principal Adverse Impact (‘PAI’) indicators and are included in Annex I of CDR 2022/12881.",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Acquisition and ownership of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Renovation of existing buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Demolition and wrecking of buildings and other structures",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of energy efficiency equipment",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Installation, maintenance and repair of renewable energy technologies",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Maintenance of roads and motorways",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        },
+        {
+          "activity": "Use of concrete in civil engineering",
+          "by_objective": {
+            "Climate Change Mitigation": "Same for all economic activities",
+            "Climate Change Adaptation": "Same for all environmental objectives",
+            "Water resources": "Same for all environmental objectives",
+            "Circular Economy": "Same for all environmental objectives",
+            "Pollution Prevention and Control": "Same for all environmental objectives",
+            "Biodiversity": "Same for all environmental objectives"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ASEAN",
+      "name": "ASEAN",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "CBI",
+      "name": "CBI",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "South Africa",
+      "name": "South Africa",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "Australia",
+      "name": "Australia",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "Singapore",
+      "name": "Singapore",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "Mauritius",
+      "name": "Mauritius",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "UAE",
+      "name": "UAE",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "Peru",
+      "name": "Peru",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "Colombia",
+      "name": "Colombia",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    },
+    {
+      "id": "Chile",
+      "name": "Chile",
+      "taxonomy_name": "Sistema de Clasificación o Taxonomía de Actividades Económicas Medioambientalmente Sostenibles de Chile (T-MAS)",
+      "publication_date": "May 31st, 2025",
+      "languages": "Spanish \nInfographics in English",
+      "geographical_coverage": "Chile",
+      "documents_link": "https://www.hacienda.cl/areas-de-trabajo/finanzas-internacionales/finanzas-sostenibles/taxonomia-para-actividades-economicas-medioambientalmente-sostenibles/documentos/sistema-de-clasificacion-o-taxonomia-de-actividades-economicas",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "No",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "ISIC",
+      "other_approach": "",
+      "env_objectives_policy": "EU Taxonomy\nChile's NDCs",
+      "social_criteria": "Yes",
+      "social_criteria_how": "The entity must:\n1. Demonstrate, in accordance with its size, as well as the complexity and nature of its operations, that it has effective procedures to prevent non-compliance with the national regulations in force and applicable to it, especially those relating to the environment, labor, free competition, consumer protection, and tax matters, as well as for the prevention of all economic and/or environmental crimes.\n2. Demonstrate, in accordance with its size, as well as the complexity and nature of its operations, due diligence to identify, prevent, mitigate, and report on its most significant actual and potential human rights impacts.",
+      "has_data": true,
+      "activities": [
+        {
+          "label": "Activity 1",
+          "name": "Construction of new buildings for residential use",
+          "ref": ""
+        },
+        {
+          "label": "Activity 2",
+          "name": "Construction of new buildings for public, commercial and service use",
+          "ref": ""
+        },
+        {
+          "label": "Activity 3",
+          "name": "Renovation of buildings for residential use",
+          "ref": ""
+        },
+        {
+          "label": "Activity 4",
+          "name": "Renovation of buildings for public, commercial and service use",
+          "ref": ""
+        },
+        {
+          "label": "Activity 5",
+          "name": "Construction of infrastructure for transportation",
+          "ref": ""
+        },
+        {
+          "label": "Activity 6",
+          "name": "Construction of public service infrastructure",
+          "ref": ""
+        },
+        {
+          "label": "Activity 7",
+          "name": "Construction of industrial and prevention infrastructure",
+          "ref": ""
+        },
+        {
+          "label": "Activity 8",
+          "name": "Demolition and site preparation",
+          "ref": ""
+        },
+        {
+          "label": "Activity 9",
+          "name": "Electrical installations, systems and energy efficiency equipment",
+          "ref": ""
+        },
+        {
+          "label": "Activity 10",
+          "name": "Real Estate Activities",
+          "ref": ""
+        }
+      ],
+      "env_objectives": [
+        {
+          "label": "Env. objective 1",
+          "name": "Climate Change Mitigation",
+          "ref": ""
+        },
+        {
+          "label": "Env. objective 2",
+          "name": "Climate Change Adaptation",
+          "ref": ""
+        },
+        {
+          "label": "Env. objective 3",
+          "name": "Sustainable use of water and marine resources",
+          "ref": ""
+        },
+        {
+          "label": "Env. objective 4",
+          "name": "Transition to a circular economy",
+          "ref": ""
+        },
+        {
+          "label": "Env. objective 5",
+          "name": "Pollution prevention and control",
+          "ref": ""
+        },
+        {
+          "label": "Env. objective 6",
+          "name": "Conservation and restoration of ecosystems and biodiversity",
+          "ref": ""
+        }
+      ],
+      "activity_objective_matrix": [
+        {
+          "activity": "Construction of new buildings for residential use",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Construction of new buildings for public, commercial and service use",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Renovation of buildings for residential use",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Renovation of buildings for public, commercial and service use",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Construction of infrastructure for transportation",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Construction of public service infrastructure",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Construction of industrial and prevention infrastructure",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Demolition and site preparation",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Electrical installations, systems and energy efficiency equipment",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        },
+        {
+          "activity": "Real Estate Activities",
+          "objectives": {
+            "Climate Change Adaptation": true,
+            "Water resources": true
+          }
+        }
+      ],
+      "green_criteria": [
+        {
+          "activity": "Construction of new buildings for residential use",
+          "by_objective": {
+            "Climate Change Mitigation": "Design stage:\nMeets all of the following criteria:\n1. Demonstrates prequalification or precertification level with respect to labeling or certification:\na. With regard to CEV: Obtain a B label or better (savings between 55 and 70%) for the housing unit.\nb. With regard to other certifications: Obtain LEED certification up to version v4.1, Silver level (at least 1% reduction in annual energy consumption budget) for the project, EDGE Advanced (40% energy savings) for\nthe project, Minergie (CEV letter C, 40% or more savings in demand) for the housing unit, CVS certified for the project (comply with requirement table 2.1.1.a. Reduction of thermal demand in housing).\n2. Declares annual operational emissions (stage B6 of the life cycle according to standard EN15978) based on the emission value per m2 indicated in the CEV for the CEV, CVS, and Minergie, and in the case of LEED, reports the emission factor used for the calculation.\n\nConstruction stage:\nComplies with at least one of the following criteria:\n1. Documents the quantity and frequency of use of low- or zero-emission machinery, in accordance with Decree No. 39 of the Chilean Ministry of the Environment, which establishes emission standards for mobile machinery. This must be supported by machinery maintenance certificates and construction records or specific documentation developed by the construction company demonstrating compliance with the requirements.\n2. Reports the emissions embodied in the product stage (stages A1-A3, according to standard EN15978) of at least two materials that make up the structural elements and two materials that make up other elements through an Environmental Product Declaration (EPD).",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required.\n\nIn the case of the construction sector, it is recommended to use the document “Level(s) Indicator 5.2: Increased risk of extreme weather events” as a reference for adaptation indicators and measures."
+          }
+        },
+        {
+          "activity": "Construction of new buildings for public, commercial and service use",
+          "by_objective": {
+            "Climate Change Mitigation": "Design Stage:\nMeets all of the following criteria:\n1. Demonstrates compliance with the following certifications:\na. Regarding Certifications: LEED certification up to version v4.1, Silver (commercial buildings, 5% energy savings), EDGE Advanced (40% energy savings), Minergie Pre-certification (education and healthcare), meeting the prescriptive energy requirements, and CES Pre-certification with a 10% energy demand reduction.\n2. Declares annual operational emissions (life cycle stage B6 according to EN15978) based on the emission value per m² indicated in the CEV for CEV, CVS, and Minergie, and for LEED, reports the emission factor used for the calculation.\n\nConstruction Phase:\nMeets at least one of the following criteria:\n1. Documents the quantity and frequency of use of low- or zero-emission machinery, according to Decree No. 39 of the Chilean Ministry of the Environment, which establishes emission standards for mobile machinery. This must be supported by machinery maintenance certificates and construction records or specific documentation developed by the construction company demonstrating compliance.\n2. Reports the emissions embodied during the product stage (stages A1-A3, according to standard EN15978) of at least two materials that make up the structural elements and two materials that make up other elements, through an Environmental Product Declaration (EPD).",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required.\n\nIn the case of the construction sector, it is recommended to use the document “Level(s) Indicator 5.2: Increased risk of extreme weather events” as a reference for adaptation indicators and measures."
+          }
+        },
+        {
+          "activity": "Renovation of buildings for residential use",
+          "by_objective": {
+            "Climate Change Mitigation": "Design Stage:\nMeets all of the following criteria:\n1. Demonstrates prequalification or precertification level with respect to energy labeling. \na. Regarding Energy Efficiency Rating (EER): Obtain a D rating or better (20% or more energy savings) per housing unit. \nb. Regarding other certifications: Obtain LEED certification up to version v4.1, Certified level (meeting the requirements of ENERGY STAR for Homes or ASHRAE 90.1-2016, depending on the project's rating system), EDGE Certified (20% energy savings), and Minergie (EER rating C, 40% or more energy savings on demand), per project.\n\nConstruction Phase:\nMeets at least one of the following criteria:\n1. Documents the quantity and frequency of use of low- or zero-emission machinery, according to Decree No. 39 of the Chilean Ministry of the Environment, which establishes emission standards for mobile machinery. This must be supported by machinery maintenance certificates and construction records or specific documentation developed by the construction company demonstrating compliance.\n2. Reports the emissions embodied during the product stage (stages A1-A3, according to standard EN15978) of at least two materials that make up the structural elements and two materials that make up other elements, through an Environmental Product Declaration (EPD).",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required.\n\nIn the case of the construction sector, it is recommended to use the document “Level(s) Indicator 5.2: Increased risk of extreme weather events” as a reference for adaptation indicators and measures."
+          }
+        },
+        {
+          "activity": "Renovation of buildings for public, commercial and service use",
+          "by_objective": {
+            "Climate Change Mitigation": "Design Stage:\nMeets all of the following criteria:\n1. Demonstrates at least a 10% savings or improvement compared to the project before renovation, through labeling during the design stage or pre-certification, such as CES, LEED, EDGE, and Minergie.\n2. Declares annual operational emissions (life cycle stage B6 according to EN15978) based on the emission value per m² indicated in the CEV for CEV, CVS, and Minergie, and, in the case of LEED, reports the emission factor used for the calculation.\n\nConstruction Phase:\nMeets at least one of the following criteria:\n1. Documents the quantity and frequency of use of low- or zero-emission machinery, according to Decree No. 39 of the Chilean Ministry of the Environment, which establishes emission standards for mobile machinery. This must be supported by machinery maintenance certificates and construction records or specific documentation developed by the construction company demonstrating compliance.\n2. Reports the emissions embodied during the product stage (stages A1-A3, according to standard EN15978) of at least two materials that make up the structural elements and two materials that make up other elements, through an Environmental Product Declaration (EPD).",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required.\n\nIn the case of the construction sector, it is recommended to use the document “Level(s) Indicator 5.2: Increased risk of extreme weather events” as a reference for adaptation indicators and measures."
+          }
+        },
+        {
+          "activity": "Construction of infrastructure for transportation",
+          "by_objective": {
+            "Climate Change Mitigation": "For all transport infrastructure, one or more of the following measures must be documented in the following stages:\nDesign Stage, requirements by infrastructure type:\n1. Pedestrian and Micromobility: no additional requirements.\n2. For land transport for motorized vehicles: consider infrastructure for the supply of sustainable biofuel, green hydrogen, electric charging points, and/or hydrogen refueling stations.\n3. Rail: consider electrified track infrastructure and associated subsystems.\n4. Airport: consider electric charging points, improvements to the electrical grid connection, and hydrogen refueling stations for airport operations.\n5. Port: consider electric refueling and hydrogen refueling for low- or zero-emission vessels.\n\nConstruction Stage:\n1. Document the quantity and frequency of use of low- or zero-emission machinery, according to Decree No. 39 of the Chilean Ministry of the Environment, which establishes emission standards for mobile machinery. This must be supported by machinery maintenance certificates and construction records or specific documentation developed by the construction company that demonstrates compliance with the requirements.\n2. Report embodied emissions at the product stage (stages A1-A3, according to EN15978 standard), of at least 2 materials through an Environmental Product Declaration (EPD).",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required.\n\nIn the case of the construction sector, it is recommended to use the document “Level(s) Indicator 5.2: Increased risk of extreme weather events” as a reference for adaptation indicators and measures."
+          }
+        },
+        {
+          "activity": "Construction of public service infrastructure",
+          "by_objective": {
+            "Climate Change Mitigation": "For all service infrastructure, one or more of the following measures must be documented in the following stages:\nDesign Stage, requirements by infrastructure type:\n1. Sewerage system: no additional requirement.\n2. Potable water supply and distribution system: no additional requirement.\n3. Wastewater treatment system, meets at least one of the following criteria:\na. Replaces a fossil fuel-based treatment system (pit latrines, septic tanks, anaerobic lagoons, etc.) with electric, hybrid, or renewable energy systems supplied by direct connection or backed by certificates (I-REC, Green-e) or registered contracts (RENOVA or Pulse).\nb. Construction of new treatment systems with low GHG emissions, distinct from pit latrines, septic tanks, anaerobic lagoons, etc., demonstrating a comparison with traditional systems.\nc. Promotes the use of energy consumption based on renewable sources.\nd. In the case of treatment plant renovations, the project improves energy efficiency by reducing average energy consumption by 20% compared to historical performance.\n\nConstruction Phase:\n1. Document the quantity and frequency of use of low- or zero-emission machinery, according to Decree No. 39 of the Chilean Ministry of the Environment, which establishes emission standards for mobile machinery. This must be supported by machinery maintenance certificates and construction records or specific documentation developed by the construction company demonstrating compliance with the requirements.\n2. Report embodied emissions from the product stage (stages A1-A3, according to EN15978) of at least two materials through an Environmental Product Declaration (EPD).",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required.\n\nIn the case of the construction sector, it is recommended to use the document “Level(s) Indicator 5.2: Increased risk of extreme weather events” as a reference for adaptation indicators and measures."
+          }
+        },
+        {
+          "activity": "Construction of industrial and prevention infrastructure",
+          "by_objective": {
+            "Climate Change Mitigation": "Meets at least one of the following criteria:\n1. Documents the quantity and frequency of use of low- or zero-emission machinery, according to Decree No. 39 of the Chilean Ministry of the Environment, which establishes emission standards for mobile machinery. This must be supported by machinery maintenance certificates and construction records or specific documentation developed by the construction company demonstrating compliance with the requirements.\n\n2. Reports embodied emissions at the product stage (stages A1-A3, according to standard EN15978) of at least two materials through an Environmental Product Declaration (EPD).",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required.\n\nIn the case of the construction sector, it is recommended to use the document “Level(s) Indicator 5.2: Increased risk of extreme weather events” as a reference for adaptation indicators and measures."
+          }
+        },
+        {
+          "activity": "Demolition and site preparation",
+          "by_objective": {
+            "Climate Change Mitigation": "For demolition work, document one or more of the following criteria:\n1. Calculation of GHG emissions corresponding to module C of the End-of-Life stage according to EN 15978, in two scenarios:\na. Traditional scenario\nb. Scenario considering proposed circularity criteria.\n2. Quantity and frequency of use of low- or zero-emission machinery.\n\nFor site preparation activities, document the following during the construction stage:\na. Quantity and frequency of use of low- or zero-emission machinery. This must be supported by machinery maintenance certificates and construction records or other specific documentation.",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required."
+          }
+        },
+        {
+          "activity": "Electrical installations, systems and energy efficiency equipment",
+          "by_objective": {
+            "Climate Change Mitigation": "Meets at least one of the following criteria:\n1. Domestic hot water (DHW), heating, and cooling equipment, and lighting, comply with the energy efficiency standards established in the following CVS certification requirements:\na. For Domestic Hot Water: 2.3.1.a. Requirement: Domestic hot water. \nb. For Heating: 2.3.1.b. Requirement: Residential Heating. \nc. For Cooling: 2.3.2.a. Requirement: Residential Cooling. \nd. For Lighting: 2.3.3.a. Requirement: Luminous Efficacy and 2.3.3.b. Requirement: Lighting Power Density.\n\n2. Installation, maintenance, or repair of electric vehicle charging stations.\n                              \n3. Energy management systems, meets at least one of the following criteria:\na. Installation of smart meters for monitoring and tracking water and energy consumption, in order to implement improvement measures.\nb. Installation of management systems for climate control and lighting, including temperature, light, and other sensors. These systems can be individual or integrated, for example, through a Building Management System (BMS).\n\n4. Renewable Energy: Incorporates any renewable energy system that meets the technical selection criteria for building construction or renovation.",
+            "Climate Change Adaptation": "1. Solutions are implemented that increase the adaptability of the system or activity, as demonstrated by compliance with:\na. The activity, by its nature, contributes to adaptation or improves the resilience of the system, or, failing that, implements measures that contribute to adaptation or improve the resilience of the system,\nOR;\nb. The climate risks of the activity are assessed and adaptation measures are implemented to reduce its vulnerability.\nAND;\n2. If the activity requires entry into the Environmental Impact Assessment System (SEIA), it must have the approval of an Environmental Qualification Resolution (RCA). For activities that have not yet entered the SEIA because they are in earlier stages of design, this criterion is not required."
+          }
+        },
+        {
+          "activity": "Real Estate Activities",
+          "by_objective": {
+            "Climate Change Mitigation": "The property involved must comply with the Technical Selection Criteria for mitigation of Eligible Economic Activities according to the type of building (residential, non-residential, new or existing)",
+            "Climate Change Adaptation": "It meets at least one of the following criteria:\n1. The property involved in the real estate activity meets the Technical Selection Criteria for evaluating the Substantial Contribution to Climate Change Mitigation, defined for economic activities in the construction sector, according to its type and condition (residential or non-residential, new or existing). Specifically, the property may fall into one of the following categories:\na. Construction of new buildings for residential use.\nb. Construction of new buildings for public, commercial, and service use.\nc. Renovation or refurbishment of buildings for residential use.\nd. Renovation or refurbishment of buildings for public, commercial, and service use.\n\n2. Organizations managing the purchase, sale, lease, or other real estate transaction of the property in question must quantify the Greenhouse Gas (GHG) emissions generated by their economic activity, at least in Scopes 1 and 2, according to the guidelines of ISO 14064. This requirement is determined by the company's classification with the Chilean Internal Revenue Service (SII):\na. If the company is classified as a medium-sized or large enterprise, it must quantify Scopes 1 and 2 and have independent verification by a competent third party, such as those authorized by the HuellaChile Program or the Voluntary Certification System for GHG and Water Use under the Framework Law on Climate Change (but not exclusively).\nb. If the company is classified as a micro or small enterprise, it must quantify Scopes 1 and 2, without requiring third-party verification.\n\nThis requirement applies to projects that must enter the Environmental Impact Assessment System (SEIA) or buildings with an occupancy load equal to or greater than 100 people in rural areas and 200 people in urban areas, which must carry out the following measures:\n1. Risk factor assessment in relation to climate change threats:\na. Review of climate threats identified as relevant to the projected life cycle of the activity and what climate threats this activity may generate on its surroundings and on other activities, to identify climate risks.\nAnnex 3.4: Climate Risks may be consulted, and for more in-depth information, the ARCLIM Climate Risk Atlas of the Ministry of the Environment.\nb. Select the specific municipality where the economic activity will take place.\nc. Review the data for the threats identified in that municipality. The threats published in ARCLIM are: heat, cold, precipitation, rain, snow, wind, humidity, insolation, and pressure.\n\n2. Cross-referencing Information: Vulnerability and Threat Level - Review which climate threats present a high level and whether the economic activity is vulnerable to them.\n\n3. Proposal of adaptation measures according to the identified risk levels.\n\n- If the economic activity is vulnerable to a threat and that threat has a \"high\" or \"very high\" level, at least one adaptation measure must be defined to reduce the activity's vulnerability to the threat(s) with this characteristic. Indicator 5.2 of Level(s): higher risk of extreme weather events, may be used as a reference.\n\n4. Implementation of measures and verification of compliance."
+          }
+        }
+      ],
+      "transition_criteria": [],
+      "dnsh_criteria": [
+        {
+          "activity": "Construction of new buildings for residential use",
+          "by_objective": {
+            "Climate Change Mitigation": "Meets at least one of the following criteria:\n1. Complies with current building thermal regulations, Article 4.1.10 of the General Ordinance on Urban Planning and Construction\n2. In saturated areas, complies with the thermal standard of Atmospheric Decontamination Plans (PDA).\n3. The heating system does not depend on biomass (black carbon) in urban areas.\n4. Complies with requirement 5.1.2.a “Greenhouse gases” for refrigerants of the national CVS certification and DS No. 3 2019, of the presidency.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.\nThe activity measures its water footprint.\n\nDuring operation:\nEnsure the watertightness of pipe installations by presenting quality certificates, through pressure tests and guarantees in accordance with the General Law on Urban Planning and Construction, which must be submitted by the subcontractor to the client, ensuring that no water leaks will occur.",
+            "Circular Economy": "In the design stage:\nMeets at least one of the following criteria:\n1. Submits the Environmental Product Declaration (EPD) for at least one product permanently installed in the project.\n2. Documents the percentage of elements with industrialization technologies based on volume (m³) or weight (ton). Such as prefabricated panels, modular construction, wood construction, steel construction, prefabricated reinforced concrete systems, 3D printing, and BIM design or planning.\n\nDuring the construction phase:\nComply with all of the following criteria:\n1. Have a Construction and Demolition Waste Management Plan (PGRCD) that also includes the priority products established by the Extended Producer Responsibility (EPR) Law.\n2. Declares, in regions where waste disposal centers exist, the management of CDW in the National Waste Declaration System (SINADER).",
+            "Pollution Prevention and Control": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.\n\nDuring operation:\nIt meets at least one of the following criteria:\n1. In saturated zones, it complies with ventilation and heating standards, as indicated in the Air Decontamination Plans (PDA).\n2. The heating system does not generate combustion inside the dwelling.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Construction of new buildings for public, commercial and service use",
+          "by_objective": {
+            "Climate Change Mitigation": "Meets at least one of the following criteria:\n1. Complies with current building thermal regulations, Article 4.1.10 of the General Ordinance on Urban Planning and Construction\n2. In saturated areas, complies with the thermal standard of Atmospheric Decontamination Plans (PDA).\n3. The heating system does not depend on biomass (black carbon) in urban areas.\n4. Complies with requirement 5.1.2.a “Greenhouse gases” for refrigerants of the national CVS certification and DS No. 3 2019, of the presidency.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.\nThe activity measures its water footprint.\n\nDuring operation:\nEnsure the watertightness of pipe installations by presenting quality certificates, through pressure tests and guarantees in accordance with the General Law on Urban Planning and Construction, which must be submitted by the subcontractor to the client, ensuring that no water leaks will occur.",
+            "Circular Economy": "In the design stage:\nMeets at least one of the following criteria:\n1. Submits the Environmental Product Declaration (EPD) for at least one product permanently installed in the project.\n2. Documents the percentage of elements with industrialization technologies based on volume (m³) or weight (ton). Such as prefabricated panels, modular construction, wood construction, steel construction, prefabricated reinforced concrete systems, 3D printing, and BIM design or planning.\n\nDuring the construction phase:\nComply with all of the following criteria:\n1. Have a Construction and Demolition Waste Management Plan (PGRCD) that also includes the priority products established by the Extended Producer Responsibility (EPR) Law.\n2. Declares, in regions where waste disposal centers exist, the management of CDW in the National Waste Declaration System (SINADER).",
+            "Pollution Prevention and Control": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.\n\nDuring operation:\nIt meets at least one of the following criteria:\n1. Complies with the INST.CAI 10.1 Active air quality requirement: CES flow rate.\n2. The heating system does not generate combustion inside the dwelling.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Renovation of buildings for residential use",
+          "by_objective": {
+            "Climate Change Mitigation": "Meets at least one of the following criteria:\n1. Complies with current building thermal regulations, Article 4.1.10 of the General Ordinance on Urban Planning and Construction\n2. In saturated areas, complies with the thermal standard of Atmospheric Decontamination Plans (PDA).\n3. The heating system does not depend on biomass (black carbon) in urban areas.\n4. Complies with requirement 5.1.2.a “Greenhouse gases” for refrigerants of the national CVS certification and DS No. 3 2019, of the presidency.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.\nThe activity measures its water footprint.\n\nDuring operation:\nEnsure the watertightness of pipe installations by presenting quality certificates, through pressure tests and guarantees in accordance with the General Law on Urban Planning and Construction, which must be submitted by the subcontractor to the client, ensuring that no water leaks will occur.",
+            "Circular Economy": "In the design stage:\nMeets at least one of the following criteria:\n1. Submits the Environmental Product Declaration (EPD) for at least one product permanently installed in the project.\n2. Documents the percentage of elements with industrialization technologies based on volume (m³) or weight (ton). Such as prefabricated panels, modular construction, wood construction, steel construction, prefabricated reinforced concrete systems, 3D printing, and BIM design or planning.\n\nDuring the construction phase:\nComply with all of the following criteria:\n1. Have a Construction and Demolition Waste Management Plan (PGRCD) that also includes the priority products established by the Extended Producer Responsibility (EPR) Law.\n2. Declares, in regions where waste disposal centers exist, the management of CDW in the National Waste Declaration System (SINADER).",
+            "Pollution Prevention and Control": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.\n\nDuring operation:\nIt meets at least one of the following criteria:\n1. In saturated zones, it complies with ventilation and heating standards, as indicated in the Air Decontamination Plans (PDA).\n2. The heating system does not generate combustion inside the dwelling.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Renovation of buildings for public, commercial and service use",
+          "by_objective": {
+            "Climate Change Mitigation": "Meets at least one of the following criteria:\n1. Complies with current building thermal regulations, Article 4.1.10 of the General Ordinance on Urban Planning and Construction\n2. In saturated areas, complies with the thermal standard of Atmospheric Decontamination Plans (PDA).\n3. The heating system does not depend on biomass (black carbon) in urban areas.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.\nThe activity measures its water footprint.\n\nDuring operation:\nEnsure the watertightness of pipe installations by presenting quality certificates, through pressure tests and guarantees in accordance with the General Law on Urban Planning and Construction, which must be submitted by the subcontractor to the client, ensuring that no water leaks will occur.",
+            "Circular Economy": "In the design stage:\nMeets at least one of the following criteria:\n1. Submits the Environmental Product Declaration (EPD) for at least one product permanently installed in the project.\n2. Documents the percentage of elements with industrialization technologies based on volume (m³) or weight (ton). Such as prefabricated panels, modular construction, wood construction, steel construction, prefabricated reinforced concrete systems, 3D printing, and BIM design or planning.\n\nDuring the construction phase:\nComply with all of the following criteria:\n1. Have a Construction and Demolition Waste Management Plan (PGRCD) that also includes the priority products established by the Extended Producer Responsibility (EPR) Law.\n2. Declares, in regions where waste disposal centers exist, the management of CDW in the National Waste Declaration System (SINADER).",
+            "Pollution Prevention and Control": "During construction:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.\n\nDuring operation:\nIt meets at least one of the following criteria:\n1. In saturated zones, it complies with ventilation and heating standards, as indicated in the Air Decontamination Plans (PDA).\n2. The heating system does not generate combustion inside the dwelling.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Construction of infrastructure for transportation",
+          "by_objective": {
+            "Climate Change Mitigation": "It meets at least one of the following criteria:\n1. It is not dedicated to the transport or storage of fossil fuels.\n2. For road maintenance works: it submits a traffic congestion mitigation plan that will be implemented during the maintenance works.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.",
+            "Circular Economy": "In the design stage:\nMeets at least one of the following criteria:\n1. Submits the Environmental Product Declaration (EPD) for at least one product permanently installed in the project.\n2. Documents the percentage of elements with industrialization technologies based on volume (m³) or weight (ton). Such as prefabricated panels, modular construction, wood construction, steel construction, prefabricated reinforced concrete systems, 3D printing, and BIM design or planning.\n\nDuring the construction phase:\nComply with all of the following criteria:\n1. The activity has a waste management and disposal plan. This is considered an important first step in initiating a transition to a circular economy within the activity, as it does not hinder efforts focused on this environmental objective.\n2. Declares, in regions where waste disposal centers exist, the management of CDW in the National Waste Declaration System (SINADER).",
+            "Pollution Prevention and Control": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Construction of public service infrastructure",
+          "by_objective": {
+            "Climate Change Mitigation": "The infrastructure is not dedicated to the transport or storage of fossil fuels.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.",
+            "Circular Economy": "In the design stage:\nMeets at least one of the following criteria:\n1. Submits the Environmental Product Declaration (EPD) for at least one product permanently installed in the project.\n2. Documents the percentage of elements with industrialization technologies based on volume (m³) or weight (ton). Such as prefabricated panels, modular construction, wood construction, steel construction, prefabricated reinforced concrete systems, 3D printing, and BIM design or planning.\n\nDuring the construction phase:\nComply with all of the following criteria:\n1. The activity has a waste management and disposal plan. This is considered an important first step in initiating a transition to a circular economy within the activity, as it does not hinder efforts focused on this Environmental Objective.\n2. Demonstrate compliance with the management and recovery obligations of Law 20.920 (Extended Producer Responsibility), which establishes the Framework for Waste Management, Extended Producer Responsibility, and the Promotion of Recycling, and its Regulations (Decree 8), if the establishment where the activity is carried out is considered a producer, importer, and/or industrial consumer of a priority product. These priority products are tires, containers and packaging, lubricating oils, electronic devices, and batteries.",
+            "Pollution Prevention and Control": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Construction of industrial and prevention infrastructure",
+          "by_objective": {
+            "Climate Change Mitigation": "The infrastructure is not dedicated to the transport or storage of fossil fuels.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.",
+            "Circular Economy": "In the design stage:\nMeets at least one of the following criteria:\n1. Submits the Environmental Product Declaration (EPD) for at least one product permanently installed in the project.\n2. Documents the percentage of elements with industrialization technologies based on volume (m³) or weight (ton). Such as prefabricated panels, modular construction, wood construction, steel construction, prefabricated reinforced concrete systems, 3D printing, and BIM design or planning.\n\nDuring the construction phase:\nComply with all of the following criteria:\n1. The activity has a waste management and disposal plan. This is considered an important first step in initiating a transition to a circular economy within the activity, as it does not hinder efforts focused on this environmental objective.\n2. Declares, in regions where waste disposal centers exist, the management of CDW in the National Waste Declaration System (SINADER).",
+            "Pollution Prevention and Control": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Demolition and site preparation",
+          "by_objective": {
+            "Climate Change Mitigation": "N/A",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.",
+            "Circular Economy": "1. The activity has a waste management and disposal plan. This is considered an important first step in initiating a transition to a circular economy within the activity, as it does not hinder efforts focused on this Environmental Objective.\n\n2. Demonstrate compliance with the management and recovery obligations of Law 20.920 (Extended Producer Responsibility), which establishes the Framework for Waste Management, Extended Producer Responsibility, and the Promotion of Recycling, and its Regulations (Decree 8), if the establishment where the activity is carried out is considered a producer, importer, and/or industrial consumer of a priority product. These priority products are tires, containers and packaging, lubricating oils, electronic devices, and batteries.\n\nAs a reference, it is recommended to use the standard NCh 3727 Waste Management – ​​Considerations for waste management in demolition works and audits prior to demolition works.",
+            "Pollution Prevention and Control": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Electrical installations, systems and energy efficiency equipment",
+          "by_objective": {
+            "Climate Change Mitigation": "Complies with current regulations on building thermal envelope Article 4.1.10 of the General Ordinance of Urbanism and Construction.",
+            "Climate Change Adaptation": "The activity has developed a climate risk analysis that includes the identification of vulnerabilities and exposure of the activity's assets and the prioritization of climate risks.",
+            "Water resources": "During the construction phase:\nThe activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a plan for compliance with applicable environmental legislation and the relevant sectoral environmental permits.\n\nDuring the operational phase:\nEnsure the watertightness of piping installations by providing quality certificates, through pressure tests and guarantees according to the General Law of Urbanism and Construction, which the subcontractor must deliver to the client, ensuring that no water losses or soil contamination will occur.",
+            "Circular Economy": "The solutions provide 5-year guarantees, as established in Article No. 18 of the General Law of Urbanism and Construction.",
+            "Pollution Prevention and Control": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits.\nIf the activity is located in saturated or latent zones, it must comply with the maximum limits established in the Decontamination Plans of its localities.",
+            "Biodiversity": "The activity has identified its main emissions, discharges, or waste, characterized its environmental area of ​​influence, and identified potential impacts on this area. It also has a compliance plan for applicable environmental legislation and the relevant sectoral environmental permits."
+          }
+        },
+        {
+          "activity": "Real Estate Activities",
+          "by_objective": {
+            "Climate Change Mitigation": "The property involved in the real estate activity meets the Technical Selection Criteria for assessing the absence of significant damage, defined for economic activities in the construction sector, according to its type and condition (residential or non-residential, new or existing). Specifically, the property may fall into one of the following categories:\na. Construction of new buildings for residential use.\nb. Construction of new buildings for public, commercial, and service use.\nc. Renovation or refurbishment of buildings for residential use.\nd. Renovation or refurbishment of buildings for public, commercial, and service use.",
+            "Climate Change Adaptation": "The property involved in the real estate activity complies with the requirements of the Territorial Planning Instrument regarding land use, and is not located in risk zones.",
+            "Water resources": "The property involved in the real estate activity meets the Technical Selection Criteria for assessing the absence of significant harm to the sustainable use and protection of water and marine resources, defined for economic activities in the construction sector, according to its type and condition (residential or non-residential, new or existing). Specifically, the property may fall into one of the following categories:\na. Construction of new buildings for residential use. \nb. Construction of new buildings for public, commercial, and service use. \nc. Renovation or refurbishment of buildings for residential use. \nd. Renovation or refurbishment of buildings for public, commercial, and service use.",
+            "Circular Economy": "The property involved in the real estate activity meets the Technical Selection Criteria for assessing whether it will cause significant harm to the transition to a circular economy, as defined for economic activities in the construction sector, according to its type and condition (residential or non-residential, new or existing). Specifically, the property may fall into one of the following categories:\na. Construction of new buildings for residential use. \nb. Construction of new buildings for public, commercial, and service use.\nc. Renovation or refurbishment of buildings for residential use.\nd. Renovation or refurbishment of buildings for public, commercial, and service use.",
+            "Pollution Prevention and Control": "The property involved in the real estate activity meets the Technical Selection Criteria for the potential for significant harm to pollution prevention and control, as defined for economic activities in the construction sector, according to its type and condition (residential or non-residential, new or existing). Specifically, the property may fall into one of the following categories:\na. Construction of new buildings for residential use. \nb. Construction of new buildings for public, commercial, and service use.\nc. Renovation or refurbishment of buildings for residential use.\nd. Renovation or refurbishment of buildings for public, commercial, and service use.",
+            "Biodiversity": "The property involved in the real estate activity meets the Technical Selection Criteria for assessing the absence of significant harm to the conservation and restoration of ecosystems and biodiversity, as defined for economic activities in the construction sector, according to its type and condition (residential or non-residential, new or existing). Specifically, the property may fall into one of the following categories:\na. Construction of new buildings for residential use. \nb. Construction of new buildings for public, commercial, and service use.\nc. Renovation or refurbishment of buildings for residential use.\nd. Renovation or refurbishment of buildings for public, commercial, and service use."
+          }
+        }
+      ],
+      "social_safeguards": []
+    },
+    {
+      "id": "Tunisia",
+      "name": "Tunisia",
+      "taxonomy_name": "",
+      "publication_date": "",
+      "languages": "",
+      "geographical_coverage": "",
+      "documents_link": "",
+      "documents_ref": "",
+      "ref_name": "",
+      "ref_publication": "",
+      "alignment_levels": "",
+      "layers": "",
+      "layers_ref": "",
+      "activity_reference": "",
+      "other_approach": "",
+      "env_objectives_policy": "",
+      "social_criteria": "",
+      "social_criteria_how": "",
+      "has_data": false,
+      "activities": [],
+      "env_objectives": [],
+      "activity_objective_matrix": [],
+      "green_criteria": [],
+      "transition_criteria": [],
+      "dnsh_criteria": [],
+      "social_safeguards": []
+    }
+  ],
+  "taxonomy_sheets": [
+    "EU",
+    "ASEAN",
+    "CBI",
+    "South Africa",
+    "Australia",
+    "Singapore",
+    "Mauritius",
+    "UAE",
+    "Peru",
+    "Colombia",
+    "Chile",
+    "Tunisia"
+  ]
+}
